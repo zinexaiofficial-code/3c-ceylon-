@@ -4,9 +4,16 @@ import React from "react";
 import { COMPANY_INFO } from "@/data/company";
 import { useCookieConsent } from "@/context/CookieConsentContext";
 
+const BUTTON_BASE_CLASS =
+  "group relative flex items-center justify-center w-[62px] h-[62px] sm:w-[68px] sm:h-[68px] rounded-full border border-black/5 hover:scale-[1.06] hover:-translate-y-0.5 active:scale-95 transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2";
+
+const TOOLTIP_CLASS =
+  "hidden sm:flex items-center pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#172334] border border-black/5 shadow-[0_8px_24px_rgba(0,0,0,0.14)] opacity-0 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200";
+
 export const FloatingReviewButtons: React.FC = () => {
   const { isOpen: isCookieBannerOpen, showPrivacyModal } = useCookieConsent();
   const { googleWriteReviewUrl, tripadvisorWriteReviewUrl } = COMPANY_INFO.reviews;
+  const facebookUrl = COMPANY_INFO.socials.facebook;
 
   // Yield cleanly when the privacy modal is open, or on narrow mobile viewports while the full-width cookie banner is visible
   const visibilityClass = showPrivacyModal
@@ -17,23 +24,43 @@ export const FloatingReviewButtons: React.FC = () => {
 
   return (
     <nav
-      aria-label="Customer Review Links"
+      aria-label="Social and Customer Review Links"
       className={`fixed right-[21px] sm:right-[20px] bottom-[92px] sm:bottom-[96px] z-[45] flex flex-col items-center gap-3 transition-opacity duration-200 ${visibilityClass}`}
     >
-      {/* 1. Google Reviews Floating Button */}
+      {/* 1. Facebook Floating Button */}
+      {facebookUrl && (
+        <a
+          href={facebookUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Follow us on Facebook"
+          className={`${BUTTON_BASE_CLASS} bg-[#1877F2] shadow-[0_8px_24px_rgba(24,119,242,0.28)] hover:shadow-[0_12px_30px_rgba(24,119,242,0.42)] focus-visible:ring-[#1877F2]`}
+        >
+          <span role="tooltip" className={TOOLTIP_CLASS}>
+            Follow us on Facebook
+          </span>
+
+          {/* Official Facebook f Logo */}
+          <svg
+            viewBox="0 0 24 24"
+            className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-current"
+            aria-hidden="true"
+          >
+            <path d="M13.5 21.5v-8.2h2.75l.41-3.2H13.5V8.05c0-.93.26-1.56 1.59-1.56h1.7V3.63c-.29-.04-1.3-.13-2.47-.13-2.44 0-4.12 1.49-4.12 4.23v2.37H7.44v3.2h2.76v8.2h3.3z" />
+          </svg>
+        </a>
+      )}
+
+      {/* 2. Google Reviews Floating Button */}
       {googleWriteReviewUrl && (
         <a
           href={googleWriteReviewUrl}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Review us on Google"
-          className="group relative flex items-center justify-center w-[62px] h-[62px] sm:w-[68px] sm:h-[68px] rounded-full bg-white border border-black/5 shadow-[0_8px_24px_rgba(0,0,0,0.14)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.20)] hover:scale-[1.06] hover:-translate-y-0.5 active:scale-95 transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4] focus-visible:ring-offset-2"
+          className={`${BUTTON_BASE_CLASS} bg-white shadow-[0_8px_24px_rgba(0,0,0,0.14)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.20)] focus-visible:ring-[#4285F4]`}
         >
-          {/* Hover Tooltip on Left */}
-          <span
-            role="tooltip"
-            className="hidden sm:flex items-center pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#172334] border border-black/5 shadow-[0_8px_24px_rgba(0,0,0,0.14)] opacity-0 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200"
-          >
+          <span role="tooltip" className={TOOLTIP_CLASS}>
             Review us on Google
           </span>
 
@@ -63,20 +90,16 @@ export const FloatingReviewButtons: React.FC = () => {
         </a>
       )}
 
-      {/* 2. Tripadvisor Reviews Floating Button */}
+      {/* 3. Tripadvisor Reviews Floating Button */}
       {tripadvisorWriteReviewUrl && (
         <a
           href={tripadvisorWriteReviewUrl}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Review us on Tripadvisor"
-          className="group relative flex items-center justify-center w-[62px] h-[62px] sm:w-[68px] sm:h-[68px] rounded-full bg-[#34E0A1] border border-black/5 shadow-[0_8px_24px_rgba(0,0,0,0.16)] hover:shadow-[0_12px_30px_rgba(52,224,161,0.38)] hover:scale-[1.06] hover:-translate-y-0.5 active:scale-95 transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AA6C] focus-visible:ring-offset-2"
+          className={`${BUTTON_BASE_CLASS} bg-[#34E0A1] shadow-[0_8px_24px_rgba(0,0,0,0.16)] hover:shadow-[0_12px_30px_rgba(52,224,161,0.38)] focus-visible:ring-[#00AA6C]`}
         >
-          {/* Hover Tooltip on Left */}
-          <span
-            role="tooltip"
-            className="hidden sm:flex items-center pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#172334] border border-black/5 shadow-[0_8px_24px_rgba(0,0,0,0.14)] opacity-0 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200"
-          >
+          <span role="tooltip" className={TOOLTIP_CLASS}>
             Review us on Tripadvisor
           </span>
 
@@ -86,7 +109,6 @@ export const FloatingReviewButtons: React.FC = () => {
             className="w-9 h-6 sm:w-10 sm:h-7 text-black"
             aria-hidden="true"
           >
-            {/* Outer top brow & twin ear tufts */}
             <path
               d="M4.2 10.6L8.2 12.2M43.8 10.6L39.8 12.2M6.8 12.8C12 6.8 36 6.8 41.2 12.8"
               fill="none"
@@ -95,7 +117,6 @@ export const FloatingReviewButtons: React.FC = () => {
               strokeLinecap="round"
               strokeLinejoin="round"
             />
-            {/* Left & Right Eye Circles */}
             <circle
               cx="14"
               cy="18.2"
@@ -112,10 +133,8 @@ export const FloatingReviewButtons: React.FC = () => {
               stroke="currentColor"
               strokeWidth="2.4"
             />
-            {/* Pupils */}
             <circle cx="14" cy="18.2" r="2.6" fill="currentColor" />
             <circle cx="34" cy="18.2" r="2.6" fill="currentColor" />
-            {/* Center Beak */}
             <path
               d="M21.2 15.8C22.8 17 25.2 17 26.8 15.8L24 23.4Z"
               fill="currentColor"

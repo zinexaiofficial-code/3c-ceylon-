@@ -86,7 +86,7 @@ export const COMPANY_INFO: CompanyInfo = {
   },
   officeHours: "24/7 Dedicated Traveler Concierge (Colombo Standard Time GMT+5:30)",
   socials: {
-    facebook: "https://facebook.com/3cceylontours",
+    facebook: "https://web.facebook.com/3cceylontours",
     instagram: "https://instagram.com/3cceylontours",
     tripadvisor: "https://www.tripadvisor.com/Attraction_Review-g297896-d34753844-Reviews-3C_Ceylon_Tours-Galle_Galle_District_Southern_Province.html",
     youtube: "https://youtube.com/@3cceylontours",
