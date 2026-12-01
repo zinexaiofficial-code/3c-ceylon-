@@ -178,7 +178,7 @@ export const SigiriyaParallaxSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Hidden SLTDA-certified guides badge as requested */}
+            {/* Hidden chauffeur-guides badge */}
             {/*
             <div className="p-4 rounded-2xl bg-black/40 backdrop-blur-md border border-white/15 flex items-center space-x-3 shadow-lg">
               <div className="w-9 h-9 rounded-full bg-[#329B38]/12 flex items-center justify-center flex-shrink-0 border border-[#329B38]/30">
@@ -186,7 +186,7 @@ export const SigiriyaParallaxSection: React.FC = () => {
               </div>
               <div>
                 <h4 className="font-bold text-sm text-white">Chauffeur-Guides</h4>
-                <p className="text-xs text-gray-300">SLTDA-certified experts</p>
+                <p className="text-xs text-gray-300">Experienced local experts</p>
               </div>
             </div>
             */}

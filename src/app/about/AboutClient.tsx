@@ -23,6 +23,7 @@ import {
   Star
 } from "lucide-react";
 import { OurWorkGallerySection } from "@/components/about/OurWorkGallerySection";
+import { OurVehicleFleetSection } from "@/components/about/OurVehicleFleetSection";
 
 interface AboutSlide {
   id: string;
@@ -276,7 +277,7 @@ export function AboutClient() {
 
             <div className="px-4 py-2 rounded-full bg-black/60 backdrop-blur-md border border-white/25 text-white font-semibold text-xs sm:text-[13px] flex items-center space-x-2 shadow-lg drop-shadow">
               <ShieldCheck className="w-4 h-4 text-[#329B38] flex-shrink-0" />
-              <span className="tracking-wide">SLTDA Certified</span>
+              <span className="tracking-wide">SLTDA-Aligned Standards</span>
             </div>
 
             <div className="px-4 py-2 rounded-full bg-black/60 backdrop-blur-md border border-white/25 text-white font-semibold text-xs sm:text-[13px] flex items-center space-x-2 shadow-lg drop-shadow">
@@ -385,7 +386,7 @@ export function AboutClient() {
             </p>
 
             <p className="text-sm sm:text-base text-[#526173] leading-relaxed font-normal">
-              From our licensed chauffeur guides to our 24/7 dedicated travel concierge, every journey is curated from scratch to bring you into the real heart of Ceylon.
+              From our experienced local chauffeur guides to our 24/7 dedicated travel concierge, every journey is curated from scratch to bring you into the real heart of Ceylon.
             </p>
 
             <div className="pt-2 flex items-center space-x-4 rtl:space-x-reverse">
@@ -454,6 +455,9 @@ export function AboutClient() {
             </div>
           </div>
         </div>
+
+        {/* Our Vehicle Fleet */}
+        <OurVehicleFleetSection />
 
         {/* Founder Profile - Champaka Mataraarachchi */}
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-[0_12px_40px_rgba(0,0,0,0.06)] border border-gray-200/90 relative overflow-hidden">
@@ -570,22 +574,26 @@ export function AboutClient() {
           </div>
         </div>
 
-        {/* Accreditations & Trust - Hidden as requested */}
-        {/*
-        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-gray-200 shadow-sm space-y-6">
-          <h2 className="font-sans text-2xl sm:text-3xl font-extrabold text-[#172334] text-center tracking-tight">
-            Official Accreditations &amp; Standards
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
-            {COMPANY_INFO.certifications.map((cert, i) => (
-              <div key={i} className="p-4 rounded-xl bg-gray-50 border border-gray-200 flex items-center space-x-3 rtl:space-x-reverse">
-                <ShieldCheck className="w-5 h-5 text-[#0E6838] flex-shrink-0" />
-                <span className="text-xs font-bold text-[#172334]">{cert}</span>
-              </div>
-            ))}
+        {/* Service Standards & SLTDA Guidelines */}
+        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-gray-200/90 shadow-[0_10px_30px_rgba(0,0,0,0.06)] space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 text-[#0E6838]">
+            <div className="w-11 h-11 rounded-2xl bg-[#329B38]/12 border border-[#329B38]/30 flex items-center justify-center flex-shrink-0">
+              <ShieldCheck className="w-6 h-6 text-[#0E6838]" />
+            </div>
+            <div>
+              <span className="text-xs font-extrabold uppercase tracking-widest text-[#D97706] block">
+                Service Quality &amp; Tourism Guidelines
+              </span>
+              <h2 className="font-sans text-2xl sm:text-3xl font-extrabold text-[#172334] tracking-tight">
+                SLTDA Standards &amp; Service Commitment
+              </h2>
+            </div>
           </div>
+
+          <p className="text-sm sm:text-base text-[#526173] font-normal leading-relaxed max-w-4xl">
+            At 3C Ceylon Tours, we are committed to maintaining high standards of service, safety, reliability, and professionalism. Our services follow the relevant standards and guidelines of the Sri Lanka Tourism Development Authority (SLTDA), ensuring a responsible and comfortable travel experience across Sri Lanka.
+          </p>
         </div>
-        */}
       </div>
 
       {/* ─────────────────────────────────────────────────────────────

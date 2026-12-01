@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ShieldCheck, X, Check, Cookie, Lock } from "lucide-react";
 import { useCookieConsent } from "@/context/CookieConsentContext";
+import { COMPANY_INFO } from "@/data/company";
 
 export const CookieConsent: React.FC = () => {
   const {
@@ -30,7 +31,7 @@ export const CookieConsent: React.FC = () => {
             pointer-events-auto"
         >
           <div className="relative overflow-hidden rounded-2xl bg-[#070B14]/95 backdrop-blur-xl border border-white/15 p-4 sm:p-5 shadow-[0_16px_50px_rgba(0,0,0,0.65)] text-white">
-            {/* Subtle luxury ambient accent glow */}
+            {/* Subtle ambient accent glow */}
             <div className="absolute top-0 right-0 -mt-8 -mr-8 w-24 h-24 bg-[#329B38]/10 rounded-full blur-2xl pointer-events-none" />
 
             {/* Header: Icon, Title & Close Button */}
@@ -170,8 +171,8 @@ export const CookieConsent: React.FC = () => {
 
               <p className="text-[11px] text-gray-400 pt-1">
                 For questions regarding your data or our bespoke tour arrangements, contact us at{" "}
-                <a href="mailto:info@3cceylontours.com" className="text-[#329B38] underline">
-                  info@3cceylontours.com
+                <a href={`mailto:${COMPANY_INFO.email}`} className="text-[#329B38] underline">
+                  {COMPANY_INFO.email}
                 </a>.
               </p>
             </div>

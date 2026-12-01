@@ -194,7 +194,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Explore Sri Lanka's rich heritage on a memorable three-day journey. Discover ancient UNESCO World Heritage Sites, experience traditional village life, climb the iconic Sigiriya Rock Fortress and explore the cultural heart of Kandy. From authentic local experiences to sacred Buddhist landmarks, this short escape offers a wonderful introduction to Sri Lanka.",
     inclusions: [
-      "Private AC vehicle with licensed English-speaking chauffeur-guide",
+      "Private AC vehicle with experienced English-speaking chauffeur-guide",
       "Airport pick-up and drop-off transfers",
       "Authentic village tour with catamaran ride, bullock cart & traditional lunch",
       "Fuel, highway tolls, parking and driver allowances",
@@ -366,7 +366,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover the diversity of Sri Lanka on a four-day journey through its cultural heartland and spectacular hill country. Explore ancient rock fortresses, experience traditional village life, discover sacred Buddhist landmarks and travel through lush tea plantations into the cool, misty landscapes of Nuwara Eliya.",
     inclusions: [
-      "Private AC vehicle with licensed chauffeur-guide",
+      "Private AC vehicle with experienced chauffeur-guide",
       "Airport pick-up and return transfers",
       "Village tour with bullock cart, catamaran ride & authentic home lunch",
       "Ceylon tea factory visit and tasting experience",
@@ -464,7 +464,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Experience the incredible diversity of Sri Lanka on an unforgettable eight-day journey with 3C Ceylon Tours. Discover ancient kingdoms, immerse yourself in authentic village life, explore sacred temples, travel through misty tea plantations, and enjoy one of the world's most scenic train journeys. From the breathtaking views of Sigiriya and the green hills of Ella to an exciting wildlife safari and the golden beaches of the southern coast, this journey brings together Sri Lanka's most memorable experiences.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide",
+      "Private AC vehicle with experienced professional chauffeur-guide",
       "Airport meet & greet with return transfers",
       "Village experience with catamaran, bullock cart and traditional lunch",
       "Scenic train tickets from Nanu Oya to Ella (subject to availability)",
@@ -598,7 +598,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover the wild and wonderful side of Sri Lanka on an unforgettable five-day adventure. From the wildlife-rich landscapes of Yala to the breathtaking mountain views of Ella, the spectacular Diyaluma Waterfall, and the golden beaches of Mirissa, this journey combines nature, adventure, culture, and coastal relaxation.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide",
+      "Private AC vehicle with experienced professional chauffeur-guide",
       "Airport meet & greet with return transfer",
       "Guided waterfall hike to Diyaluma Falls",
       "Koggala Lake boat cruise",
@@ -705,7 +705,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover the breathtaking beauty of Sri Lanka on an unforgettable eight-day journey through its cultural heartland and spectacular hill country. From the sacred temples of Kandy to the lush tea plantations of Nuwara Eliya, the dramatic landscapes of Horton Plains, and the charming mountain town of Ella, this tour brings you closer to the natural beauty and authentic experiences of Sri Lanka.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide",
+      "Private AC vehicle with experienced professional chauffeur-guide",
       "Airport pick-up and drop-off transfers",
       "Scenic train tickets from Nanu Oya to Ella (subject to availability)",
       "Ceylon tea factory visit and tasting",
@@ -1142,7 +1142,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover a different side of Sri Lanka on this eight-day journey from the ancient rock fortress of Sigiriya to the historic kingdom of Anuradhapura and the vibrant northern city of Jaffna. Experience traditional village life, explore remarkable archaeological sites, discover colourful Hindu temples, taste authentic local cuisine, and enjoy the unique landscapes of Sri Lanka's northern islands.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide throughout",
+      "Private AC vehicle with experienced professional chauffeur-guide throughout",
       "Airport pick-up and drop-off transfers",
       "Village tour with bullock cart, catamaran ride & traditional lunch",
       "All driver accommodation, fuel, highway tolls and parking",
@@ -1275,7 +1275,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover the best of Sri Lanka on an unforgettable fifteen-day journey, starting with the ancient wonders of Sigiriya and continuing to the beautiful east coast. Enjoy tropical beaches, surfing, lagoon adventures, and authentic local experiences before travelling to the misty mountains of Ella for scenic hikes, waterfalls, cafés, and nightlife. Finish your adventure along the spectacular southern coastline, exploring Mirissa, Weligama, Ahangama, and historic Galle before departure.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide for all 15 days",
+      "Private AC vehicle with experienced professional chauffeur-guide for all 15 days",
       "Airport meet & greet with return transfer",
       "Village tour with bullock cart, catamaran ride & traditional lunch",
       "All driver lodging, highway tolls, parking and fuel",
@@ -1474,7 +1474,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Discover the very best of Sri Lanka on an unforgettable 15-day journey through the island's diverse landscapes and rich heritage. Explore ancient rock fortresses, experience traditional village life, wander through lush tea plantations, enjoy one of the world's most scenic train journeys, encounter wildlife on safari, relax on beautiful southern beaches, cruise across Koggala Lake and explore the extraordinary biodiversity of Sinharaja Rainforest. With your private chauffeur-guide and personalized travel assistance, experience Sri Lanka at a comfortable pace while discovering its culture, nature and warm hospitality.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide for all 15 days",
+      "Private AC vehicle with experienced professional chauffeur-guide for all 15 days",
       "Airport meet & greet with return transfers",
       "Village tour with bullock cart, catamaran lake cruise & traditional home lunch",
       "Scenic train tickets from Nanu Oya to Ella (subject to availability)",
@@ -1830,7 +1830,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "From the wild rapids of the Kelani River to the mist-covered peaks of the Knuckles Range and the sacred summit of Adam's Peak, this active journey showcases the dramatic natural power and spiritual heights of Sri Lanka. Experience white-water rafting, cloud forest trekking, and an unforgettable sunrise above the clouds on the island's most revered mountain.",
     inclusions: [
-      "Private AC vehicle with licensed adventure chauffeur-guide for all 9 days",
+      "Private AC vehicle with experienced adventure chauffeur-guide for all 9 days",
       "Airport meet & greet with return transfers",
       "Kitulgala white-water rafting session with professional river guides and safety equipment",
       "Licensed Knuckles mountain trekking guide",
@@ -1976,7 +1976,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
     ],
     overview: "Immerse yourself in the captivating world of Sri Lankan gemstones, traditional craftsmanship, and primordial rainforest. Journey into Ratnapura—the historic 'City of Gems'—to descend into working artisan gem pits, discover how world-renowned Ceylon sapphires are mined, cut, and polished, witness traditional kithul syrup tapping in Erathna, and explore the dense, living canopy of Sinharaja Rainforest.",
     inclusions: [
-      "Private AC vehicle with licensed professional chauffeur-guide for all 7 days",
+      "Private AC vehicle with experienced professional chauffeur-guide for all 7 days",
       "Airport meet & greet with return transfer",
       "Authorized artisan gem mine visit and lapidary demonstration",
       "Erathna tea estate & traditional kithul tapping demonstration with local producer",

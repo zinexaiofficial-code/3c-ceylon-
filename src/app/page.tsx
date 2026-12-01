@@ -129,7 +129,7 @@ export default function HomePage() {
               Why Travel With Us.
             </h2>
             <p className="text-base sm:text-lg text-[#526173] font-normal">
-              Uncompromising luxury, authentic hospitality, and peace of mind across Sri Lanka.
+              Comfortable transportation, authentic hospitality, and peace of mind across Sri Lanka.
             </p>
           </div>
 

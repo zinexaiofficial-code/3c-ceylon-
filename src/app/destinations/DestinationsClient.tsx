@@ -310,7 +310,7 @@ export function DestinationsClient() {
 
             <div className="px-4 py-2 rounded-full bg-black/60 backdrop-blur-md border border-white/25 text-white font-semibold text-xs sm:text-[13px] flex items-center space-x-2 shadow-lg drop-shadow">
               <ShieldCheck className="w-4 h-4 text-[#329B38] flex-shrink-0" />
-              <span className="tracking-wide">SLTDA Certified</span>
+              <span className="tracking-wide">SLTDA-Aligned Standards</span>
             </div>
 
             <div className="px-4 py-2 rounded-full bg-black/60 backdrop-blur-md border border-white/25 text-white font-semibold text-xs sm:text-[13px] flex items-center space-x-2 shadow-lg drop-shadow">

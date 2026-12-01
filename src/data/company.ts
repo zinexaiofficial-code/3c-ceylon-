@@ -71,8 +71,8 @@ export const COMPANY_INFO: CompanyInfo = {
   whatsappSecondary: "94769141852",
   whatsappSecondaryFormatted: "+94 76 914 1852",
   whatsappDefaultMessage: "Hello 3C Ceylon Tours! I am interested in planning a customized Sri Lanka holiday. Please share more details.",
-  email: "3cceylon.tours@gmail.com",
-  inquiryEmail: "3cceylon.tours@gmail.com",
+  email: "info@3cceylon.com",
+  inquiryEmail: "info@3cceylon.com",
   address: {
     street: "Level 12, West Tower, World Trade Center",
     city: "Colombo 01",
@@ -97,10 +97,10 @@ export const COMPANY_INFO: CompanyInfo = {
     tripadvisorWriteReviewUrl: "https://www.tripadvisor.com/UserReviewEdit-g297896-d34753844-3C_Ceylon_Tours-Galle_Galle_District_Southern_Province.html"
   },
   certifications: [
-    "Sri Lanka Tourism Development Authority (SLTDA) Approved Operator",
-    "Sri Lanka Association of Inbound Tour Operators (SLAITO) Member",
-    "Certified Safe & Secure Tourism Protocols",
-    "Ethical Wildlife & Environmental Protection Pledge"
+    "Guided by Sri Lanka Tourism Development Authority (SLTDA) Standards & Guidelines",
+    "Committed to Safe & Responsible Travel Protocols",
+    "Ethical Wildlife & Environmental Protection Pledge",
+    "Dedicated 24/7 Traveler Support & Reliability"
   ],
   features: [
     {
@@ -110,13 +110,13 @@ export const COMPANY_INFO: CompanyInfo = {
     },
     {
       title: "Chauffeur-Guides of Distinction",
-      desc: "English-speaking, government-licensed tourist chauffeurs with deep cultural, botanical, and wildlife expertise.",
+      desc: "English-speaking, experienced local tourist chauffeurs with deep cultural, botanical, and wildlife expertise.",
       icon: "ShieldCheck"
     },
     /*
     {
-      title: "Luxury & Eco-Friendly Fleet",
-      desc: "Premium air-conditioned Mercedes, Toyota Prado SUVs, luxury vans, and hybrid vehicles with on-board Wi-Fi and chilled amenities.",
+      title: "Comfortable & Eco-Friendly Fleet",
+      desc: "Air-conditioned sedans, passenger vans, mini buses, SUVs, and hybrid vehicles with on-board Wi-Fi and chilled amenities.",
       icon: "Car"
     },
     */

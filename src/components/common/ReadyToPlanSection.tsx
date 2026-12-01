@@ -71,7 +71,7 @@ export const ReadyToPlanSection: React.FC = () => {
           </div>
           <div className="flex items-center space-x-2">
             <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#F59E0B]" />
-            <span>SLTDA Certified Specialists</span>
+            <span>SLTDA Standards Aligned</span>
           </div>
           <div className="flex items-center space-x-2">
             <span className="w-2 h-2 rounded-full bg-[#329B38] " />

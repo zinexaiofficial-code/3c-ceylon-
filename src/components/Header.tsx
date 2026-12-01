@@ -257,7 +257,7 @@ export const Header: React.FC = () => {
           {/* Drawer Bottom Footer */}
           <div className="px-5 py-4 border-t border-white/10 bg-[#020614] flex-shrink-0 text-center">
             <p className="text-xs text-gray-400 font-medium">
-              3C Ceylon Tours • SLTDA-Approved Destination Specialists
+              3C Ceylon Tours • Private Sri Lanka Travel Specialists
             </p>
           </div>
         </div>,
