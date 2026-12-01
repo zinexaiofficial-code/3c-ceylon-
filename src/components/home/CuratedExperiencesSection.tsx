@@ -73,7 +73,7 @@ const CURATED_EXPERIENCES: CuratedExperienceItem[] = [
     id: "exp-family",
     name: "FAMILY & MULTI-GEN",
     slug: "family-holidays",
-    image: "/images/experiences/curated/family-holidays.png",
+    image: "/images/experiences/curated/family-multi-gen.jpg",
     badgeColor: "#10B981",
     icon: Users,
     gridSpan: "col-span-12 sm:col-span-6 lg:col-span-3 h-[400px] sm:h-[440px] lg:h-[470px]",
