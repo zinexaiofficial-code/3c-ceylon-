@@ -67,7 +67,7 @@ const SPIRITUAL_ACTIVITIES: SpiritualActivityItem[] = [
   {
     id: "spirit-vipassana",
     name: "VIPASSANA RETREAT CENTRES",
-    image: "/images/spiritual/img_4018.jpg",
+    image: "/images/spiritual/vipassana-retreat.webp",
     badgeColor: "#8B5CF6", // Spiritual Purple
     icon: Sparkles,
     gridSpan: "col-span-12 sm:col-span-6 lg:col-span-3 h-[400px] sm:h-[440px] lg:h-[470px]",
