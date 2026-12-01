@@ -36,7 +36,7 @@ const HERO_SLIDES: HeroSlide[] = [
     tagline: "PREMIER SRI LANKA DESTINATION SPECIALISTS",
     titlePrefix: "Discover the ",
     titleHighlight: "Soul of Sri Lanka",
-    subtitle: "Extraordinary journeys. Timeless memories. Beautifully crafted private luxury holidays by 3C Ceylon Tours.",
+    subtitle: "Extraordinary journeys. Timeless memories. Beautifully crafted private holidays by 3C Ceylon Tours.",
     locationBadge: "Sigiriya Rock Citadel & Misty Valley Overlook",
     badgeLabel: "Iconic Sunrise Vista"
   },
@@ -80,7 +80,7 @@ const HERO_SLIDES: HeroSlide[] = [
     tagline: "PRISTINE COASTLINES & GOLDEN SHORES",
     titlePrefix: "Indulge in Pure ",
     titleHighlight: "Tropical Serenity",
-    subtitle: "Warm Indian Ocean waves, secluded palm coves, and oceanfront luxury.",
+    subtitle: "Warm Indian Ocean waves, secluded palm coves, and serene oceanfront retreats.",
     locationBadge: "Mirissa, Bentota & Southern Beaches",
     badgeLabel: "Coastal Paradise"
   }

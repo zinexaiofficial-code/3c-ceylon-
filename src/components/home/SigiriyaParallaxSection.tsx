@@ -163,7 +163,7 @@ export const SigiriyaParallaxSection: React.FC = () => {
 
           {/* Short Narrative */}
           <p className="text-sm sm:text-base text-gray-100 leading-relaxed font-normal max-w-lg [text-shadow:_0_1px_8px_rgba(0,0,0,0.95)]">
-            Stand in awe before the 5th-century fortress citadel of Sigiriya. Traverse untouched wilderness, misty Ceylon tea hills, and sunlit coastlines with bespoke chauffeured luxury crafted exclusively for you.
+            Stand in awe before the 5th-century fortress citadel of Sigiriya. Traverse untouched wilderness, misty Ceylon tea hills, and sunlit coastlines with bespoke chauffeured journeys crafted exclusively for you.
           </p>
 
           {/* Luxury Feature Badges */}

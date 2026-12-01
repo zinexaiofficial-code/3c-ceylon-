@@ -5,7 +5,9 @@ import { LanguageProvider } from "@/context/LanguageContext";
 import { CookieConsentProvider } from "@/context/CookieConsentContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { ReadyToPlanSection } from "@/components/common/ReadyToPlanSection";
+import { FloatingReviewButtons } from "@/components/FloatingReviewButtons";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { CookieConsent } from "@/components/CookieConsent";
 import { DynamicBackground } from "@/components/DynamicBackground";
@@ -36,7 +38,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://3cceylontours.com"),
   title: {
-    default: "3C Ceylon Tours | Luxury Sri Lanka Tours",
+    default: "3C Ceylon Tours | Sri Lanka Tours & Travel",
     template: "%s | 3C Ceylon Tours",
   },
   icons: {
@@ -59,7 +61,7 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   description:
-    "Award-quality bespoke travel agency in Sri Lanka. Tailor-made luxury tour packages, cultural heritage, private wildlife safaris, tea hills, and beach holidays with dedicated chauffeur-guides.",
+    "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
   keywords: [
     "Sri Lanka tour packages",
     "Sri Lanka travel agency",
@@ -68,8 +70,9 @@ export const metadata: Metadata = {
     "Sri Lanka honeymoon tours",
     "Sri Lanka wildlife safari tours",
     "tailor-made Sri Lanka tours",
+    "tailor-made tour packages",
     "best places to visit in Sri Lanka",
-    "luxury Sri Lanka travel",
+    "Sri Lanka tours and travel",
     "Sri Lanka chauffeur guide",
     "3C Ceylon Tours"
   ],
@@ -80,8 +83,8 @@ export const metadata: Metadata = {
     canonical: "https://3cceylontours.com",
   },
   openGraph: {
-    title: "3C Ceylon Tours | Luxury Sri Lanka Tours",
-    description: "Extraordinary journeys. Timeless memories. Beautifully crafted private luxury holidays in Sri Lanka.",
+    title: "3C Ceylon Tours | Sri Lanka Tours & Travel",
+    description: "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
     url: "https://3cceylontours.com",
     siteName: "3C Ceylon Tours",
     images: [
@@ -97,8 +100,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "3C Ceylon Tours | Luxury Sri Lanka Tours",
-    description: "Discover the soul of Sri Lanka with bespoke tailor-made luxury journeys, private wildlife safaris, and 5-star chauffeur guides.",
+    title: "3C Ceylon Tours | Sri Lanka Tours & Travel",
+    description: "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
     images: ["/images/welcome-srilanka.jpg"],
     creator: "@3cceylontours",
   },
@@ -169,8 +172,10 @@ export default function RootLayout({
           <LanguageProvider>
             <Header />
             <main className="flex-grow relative z-10">{children}</main>
+            <TestimonialsSection />
             <ReadyToPlanSection />
             <Footer />
+            <FloatingReviewButtons />
             <FloatingWhatsApp />
             <CookieConsent />
           </LanguageProvider>

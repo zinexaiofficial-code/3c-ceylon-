@@ -213,7 +213,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
     hero: {
       tagline: "Erstklassige Sri Lanka Reisespezialisten",
       headline: "Entdecken Sie die Seele Sri Lankas",
-      subheading: "Außergewöhnliche Reisen. Zeitlose Erinnerungen. Wunderschön gestalteter Luxusurlaub mit 3C Ceylon Tours.",
+      subheading: "Außergewöhnliche Reisen. Zeitlose Erinnerungen. Wunderschön gestalteter Privaturlaub mit 3C Ceylon Tours.",
       exploreBtn: "Reisepakete Entdecken",
       planBtn: "Individuelle Reise Planen",
       scrollDown: "Nach unten scrollen",
@@ -300,7 +300,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
     hero: {
       tagline: "Spécialistes du Voyage d'Exception au Sri Lanka",
       headline: "Découvrez l'Âme du Sri Lanka",
-      subheading: "Voyages extraordinaires. Souvenirs intemporels. Séjours privés de luxe conçus avec passion par 3C Ceylon Tours.",
+      subheading: "Voyages extraordinaires. Souvenirs intemporels. Séjours privés sur mesure conçus avec passion par 3C Ceylon Tours.",
       exploreBtn: "Découvrir les Circuits",
       planBtn: "Créer Votre Voyage Privé",
       scrollDown: "Défiler pour Explorer",
@@ -338,7 +338,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       experiencesTitle: "Expériences Sur Mesure",
       experiencesSubtitle: "Vivez le voyage qui correspond parfaitement à vos aspirations.",
       whyUsTitle: "Le Standard 3C: Attention, Confort, Savoir-faire",
-      whyUsSubtitle: "L'expertise d'une agence réceptive locale dédiée au luxe et à l'authenticité.",
+      whyUsSubtitle: "L'expertise d'une agence réceptive locale dédiée à l'excellence et à l'authenticité.",
       testimonialsTitle: "Témoignages de Voyageurs",
       testimonialsSubtitle: "Les récits authentiques de nos voyageurs internationaux.",
       journalTitle: "Inspiration & Récits de Voyage",
@@ -387,7 +387,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
     hero: {
       tagline: "Especialistas en Viajes Exclusivos en Sri Lanka",
       headline: "Descubra el Alma de Sri Lanka",
-      subheading: "Viajes extraordinarios. Recuerdos inolvidables. Vacaciones privadas de lujo diseñadas a medida por 3C Ceylon Tours.",
+      subheading: "Viajes extraordinarios. Recuerdos inolvidables. Vacaciones privadas diseñadas a medida por 3C Ceylon Tours.",
       exploreBtn: "Explorar Paquetes",
       planBtn: "Planear Viaje a Medida",
       scrollDown: "Desplácese para Descubrir",
@@ -412,7 +412,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       travelStyle: "Estilo de Viaje",
       findTours: "Buscar Tour Ideal",
       expertGuidance: "Conserje 24/7",
-      bespokeLuxury: "Itinerarios de Lujo",
+      bespokeLuxury: "Itinerarios a Medida",
       verifiedReviews: "Opiniones 5 Estrellas"
     },
     sections: {
@@ -474,7 +474,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
     hero: {
       tagline: "Specialisti di Viaggi Esclusivi in Sri Lanka",
       headline: "Scopri l'Anima dello Sri Lanka",
-      subheading: "Viaggi straordinari. Ricordi senza tempo. Vacanze private di lusso curate nei minimi dettagli da 3C Ceylon Tours.",
+      subheading: "Viaggi straordinari. Ricordi senza tempo. Vacanze private su misura curate nei minimi dettagli da 3C Ceylon Tours.",
       exploreBtn: "Esplora i Tour",
       planBtn: "Pianifica Viaggio su Misura",
       scrollDown: "Scorri per Scoprire",
@@ -499,7 +499,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       travelStyle: "Stile di Viaggio",
       findTours: "Trova il Tuo Tour",
       expertGuidance: "Concierge 24/7",
-      bespokeLuxury: "Itinerari di Lusso",
+      bespokeLuxury: "Itinerari su Misura",
       verifiedReviews: "Recensioni a 5 Stelle"
     },
     sections: {
@@ -624,7 +624,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       errorMessage: "Пожалуйста, заполните все обязательные поля."
     },
     footer: {
-      tagline: "Незабываемые путешествия. Индивидуальный роскошный отдых на Шри-Ланке.",
+      tagline: "Незабываемые путешествия. Индивидуальный отдых на Шри-Ланке.",
       quickLinks: "Навигация",
       destinations: "Направления",
       contactUs: "Прямая Связь",
@@ -673,7 +673,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       travelStyle: "旅行偏好",
       findTours: "寻找理想行程",
       expertGuidance: "24/7 专属管家",
-      bespokeLuxury: "纯正奢华定制",
+      bespokeLuxury: "纯正私人定制",
       verifiedReviews: "真实五星好评"
     },
     sections: {
@@ -735,7 +735,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
     hero: {
       tagline: "スリランカ最高峰のプライベート旅行スペシャリスト",
       headline: "スリ兰カの魂に出会う旅へ",
-      subheading: "特別な感動。永遠の思い出。3C Ceylon Tours がお届けする極上のプライベートラグジュアリーホリデー。",
+      subheading: "特別な感動。永遠の思い出。3C Ceylon Tours がお届けするオーダーメイドのプライベートホリデー。",
       exploreBtn: "ツアーを見る",
       planBtn: "旅をプランニング",
       scrollDown: "下にスクロール",
@@ -820,9 +820,9 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       planTrip: "صمم رحلتك الخاصة"
     },
     hero: {
-      tagline: "خبراء السياحة الفاخرة الأولى في سريلانكا",
+      tagline: "خبراء السياحة الخاصة الأولى في سريلانكا",
       headline: "اكتشف روح وجوهر سريلانكا",
-      subheading: "رحلات استثنائية. ذكريات لا تُنسى. إجازات خاصة فاخرة ومصممة بعناية فائقة من شركة 3C Ceylon Tours.",
+      subheading: "رحلات استثنائية. ذكريات لا تُنسى. إجازات خاصة مصممة بعناية فائقة من شركة 3C Ceylon Tours.",
       exploreBtn: "استكشف الباقات السياحية",
       planBtn: "صمم رحلتك الخاصة",
       scrollDown: "مرر للأسفل للاستكشاف",
@@ -885,7 +885,7 @@ const DICTIONARIES: Record<SupportedLocale, Translations> = {
       errorMessage: "يرجى تعبئة جميع الحقول المطلوبة."
     },
     footer: {
-      tagline: "رحلات استثنائية. ذكريات لا تُنسى. إجازات خاصة وفاخرة في سريلانكا.",
+      tagline: "رحلات استثنائية. ذكريات لا تُنسى. إجازات خاصة ومصممة حسب الطلب في سريلانكا.",
       quickLinks: "روابط سريعة",
       destinations: "أهم الوجهات",
       contactUs: "اتصال مباشر",

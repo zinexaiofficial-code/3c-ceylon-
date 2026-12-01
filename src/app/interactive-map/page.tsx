@@ -1,9 +1,26 @@
 import React from "react";
+import type { Metadata } from "next";
 import { InteractiveSriLankaMap } from "@/components/home/InteractiveSriLankaMap";
 
-export const metadata = {
-  title: "Interactive Sri Lanka Tourism Map | 3C Ceylon Tours",
-  description: "Explore Sri Lanka's popular beaches, wildlife sanctuaries, historical citadels, adventure hubs, and culinary hotspots on our interactive island map."
+export const metadata: Metadata = {
+  title: "Interactive Sri Lanka Tourism Map",
+  description:
+    "Explore Sri Lanka's popular beaches, wildlife sanctuaries, historical citadels, adventure hubs, and culinary hotspots on our interactive island map.",
+  alternates: {
+    canonical: "https://3cceylontours.com/interactive-map",
+  },
+  openGraph: {
+    title: "Interactive Sri Lanka Tourism Map | 3C Ceylon Tours",
+    description:
+      "Explore Sri Lanka's popular beaches, wildlife sanctuaries, historical citadels, adventure hubs, and culinary hotspots on our interactive island map.",
+    url: "https://3cceylontours.com/interactive-map",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Interactive Sri Lanka Tourism Map | 3C Ceylon Tours",
+    description:
+      "Explore Sri Lanka's popular beaches, wildlife sanctuaries, historical citadels, adventure hubs, and culinary hotspots on our interactive island map.",
+  },
 };
 
 export default function InteractiveMapPage() {

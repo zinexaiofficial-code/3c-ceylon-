@@ -100,7 +100,7 @@ export const OurJourneyCategoriesSection: React.FC = () => {
             </h2>
 
             <p className="text-sm sm:text-base text-[#526173] font-normal leading-relaxed">
-              Tailor-made luxury itineraries and specialized expeditions across the island.
+              Tailor-made travel itineraries and specialized expeditions across the island.
             </p>
           </div>
 

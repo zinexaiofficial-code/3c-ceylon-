@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { HeroSection } from "@/components/HeroSection";
@@ -7,7 +8,6 @@ import { WhyExploreSriLanka } from "@/components/home/WhyExploreSriLanka";
 import { SigiriyaParallaxSection } from "@/components/home/SigiriyaParallaxSection";
 import { TourismExperienceGrid } from "@/components/TourismExperienceGrid";
 import { InteractiveSriLankaMap } from "@/components/home/InteractiveSriLankaMap";
-import { PassportMemoriesScrollSection } from "@/components/home/PassportMemoriesScrollSection";
 import { LeopardFullscreenScrollSection } from "@/components/home/LeopardFullscreenScrollSection";
 import { OurJourneyCategoriesSection } from "@/components/home/OurJourneyCategoriesSection";
 import { PackageCard } from "@/components/PackageCard";
@@ -19,7 +19,6 @@ import { SpiritualActivitiesSection } from "@/components/home/SpiritualActivitie
 import { CeylonGemsSection } from "@/components/home/CeylonGemsSection";
 import { DestinationCard } from "@/components/DestinationCard";
 import { ExperienceCard } from "@/components/ExperienceCard";
-import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { ExperienceBestSection } from "@/components/home/ExperienceBestSection";
 import { TOUR_PACKAGES } from "@/data/packages";
 import { DESTINATIONS } from "@/data/destinations";
@@ -37,6 +36,38 @@ import {
   MessageCircle,
   Award
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "3C Ceylon Tours | Sri Lanka Tours & Travel",
+  },
+  description:
+    "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
+  alternates: {
+    canonical: "https://3cceylontours.com",
+  },
+  openGraph: {
+    title: "3C Ceylon Tours | Sri Lanka Tours & Travel",
+    description:
+      "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
+    url: "https://3cceylontours.com",
+    images: [
+      {
+        url: "/images/welcome-srilanka.jpg",
+        width: 1200,
+        height: 630,
+        alt: "3C Ceylon Tours - Sri Lanka Tours & Travel",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "3C Ceylon Tours | Sri Lanka Tours & Travel",
+    description:
+      "Discover Sri Lanka with 3C Ceylon Tours. Explore tailor-made tour packages, cultural heritage, wildlife safaris, beautiful beaches and unforgettable travel experiences.",
+    images: ["/images/welcome-srilanka.jpg"],
+  },
+};
 
 export default function HomePage() {
   const featuredPackages = TOUR_PACKAGES.filter(p => p.featured).slice(0, 3);
@@ -66,9 +97,6 @@ export default function HomePage() {
 
       {/* 6. Premium Scroll-Triggered Fullscreen Image Expansion (The Ceylon Leopard) */}
       <LeopardFullscreenScrollSection />
-
-      {/* 7. Passport Memories Fullscreen Scroll Expansion Section ("popup and size up" effect) */}
-      <PassportMemoriesScrollSection />
 
       {/* Interactive Sri Lanka Tourism Map Section (Preserved for future use) */}
       {/* <InteractiveSriLankaMap /> */}
@@ -179,9 +207,6 @@ export default function HomePage() {
 
       {/* 11. Ceylon Gems & Precious Jewels Section */}
       <CeylonGemsSection />
-
-      {/* 12. Customer Reviews - Elfsight All-in-One Reviews Widget */}
-      <TestimonialsSection />
 
       {/* 12. Experience The Best In Travel (Checkerboard Alternating 6-Block Mosaic) */}
       <ExperienceBestSection />

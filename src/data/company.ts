@@ -32,6 +32,10 @@ export interface CompanyInfo {
     youtube: string;
     linkedin: string;
   };
+  reviews: {
+    googleWriteReviewUrl: string;
+    tripadvisorWriteReviewUrl: string;
+  };
   certifications: string[];
   features: {
     title: string;
@@ -52,7 +56,7 @@ export const COMPANY_INFO: CompanyInfo = {
   legalName: "3C Ceylon Tours (Pvt) Ltd",
   tagline: "Your Journey, Our Passion",
   slogan: "Extraordinary journeys. Timeless memories. Beautifully crafted by 3C Ceylon Tours.",
-  description: "Premier destination management company and bespoke luxury tour operator in Sri Lanka. We craft private, authentic, and unforgettable island journeys with 24/7 dedicated concierge service.",
+  description: "Premier destination management company and bespoke tour operator in Sri Lanka. We craft private, authentic, and unforgettable island journeys with 24/7 dedicated concierge service.",
   founder: {
     name: "Champaka Mataraarachchi",
     title: "Founder & Senior Tour Operator | 3C Ceylon Tours",
@@ -84,9 +88,13 @@ export const COMPANY_INFO: CompanyInfo = {
   socials: {
     facebook: "https://facebook.com/3cceylontours",
     instagram: "https://instagram.com/3cceylontours",
-    tripadvisor: "https://tripadvisor.com/profile/3cceylontours",
+    tripadvisor: "https://www.tripadvisor.com/Attraction_Review-g297896-d34753844-Reviews-3C_Ceylon_Tours-Galle_Galle_District_Southern_Province.html",
     youtube: "https://youtube.com/@3cceylontours",
     linkedin: "https://linkedin.com/company/3cceylontours"
+  },
+  reviews: {
+    googleWriteReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJoa5oS6UjrQUROdQGh5OHv4M",
+    tripadvisorWriteReviewUrl: "https://www.tripadvisor.com/UserReviewEdit-g297896-d34753844-3C_Ceylon_Tours-Galle_Galle_District_Southern_Province.html"
   },
   certifications: [
     "Sri Lanka Tourism Development Authority (SLTDA) Approved Operator",
@@ -97,7 +105,7 @@ export const COMPANY_INFO: CompanyInfo = {
   features: [
     {
       title: "100% Tailor-Made Journeys",
-      desc: "Every itinerary is individually curated to match your travel pace, interests, luxury standards, and desires.",
+      desc: "Every itinerary is individually curated to match your travel pace, interests, comfort standards, and desires.",
       icon: "Compass"
     },
     {

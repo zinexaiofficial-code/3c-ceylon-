@@ -31,8 +31,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ initialPackageTitle, o
     whatsapp: "",
     dates: "",
     travelers: "2",
-    style: "Boutique Luxury",
-    accommodation: "5-Star Luxury Resorts",
+    style: "Boutique & Heritage",
+    accommodation: "5-Star Hotels & Resorts",
     message: initialPackageTitle 
       ? `Hello 3C Ceylon Tours, I am interested in booking or customizing the "${initialPackageTitle}" package.` 
       : "",
@@ -110,8 +110,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ initialPackageTitle, o
                 whatsapp: "",
                 dates: "",
                 travelers: "2",
-                style: "Boutique Luxury",
-                accommodation: "5-Star Luxury Resorts",
+                style: "Boutique & Heritage",
+                accommodation: "5-Star Hotels & Resorts",
                 message: "",
                 websiteHoneypot: ""
               });
@@ -282,8 +282,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ initialPackageTitle, o
             onChange={handleChange}
             className="w-full px-4 py-3.5 rounded-2xl bg-[#F8FAF7] border border-gray-200 text-[#172334] text-sm focus:outline-none focus:bg-white focus:border-[#329B38] focus:ring-2 focus:ring-[#329B38]/20 transition-all font-medium cursor-pointer"
           >
-            <option value="Ultra-Luxury">Ultra-Luxury & VIP</option>
-            <option value="Boutique Luxury">Boutique & Heritage</option>
+            <option value="Bespoke & VIP">Bespoke &amp; VIP</option>
+            <option value="Boutique & Heritage">Boutique &amp; Heritage</option>
             <option value="Wildlife Safari">Wildlife Safari</option>
             <option value="Honeymoon Romance">Romantic Honeymoon</option>
             <option value="Family Comfort">Family Adventure</option>
@@ -305,10 +305,10 @@ export const ContactForm: React.FC<ContactFormProps> = ({ initialPackageTitle, o
             onChange={handleChange}
             className="w-full pl-10 pr-4 rtl:pl-4 rtl:pr-10 py-3.5 rounded-2xl bg-[#F8FAF7] border border-gray-200 text-[#172334] text-sm focus:outline-none focus:bg-white focus:border-[#329B38] focus:ring-2 focus:ring-[#329B38]/20 transition-all font-medium cursor-pointer"
           >
-            <option value="5-Star Luxury Resorts">5-Star Luxury Hotels & Resorts</option>
+            <option value="5-Star Hotels & Resorts">5-Star Hotels &amp; Resorts</option>
             <option value="Boutique Heritage Villas">Boutique Heritage & Tea Bungalows</option>
-            <option value="Eco Safari Glamping">Luxury Eco-Safari Glamping Lodges</option>
-            <option value="Beachfront Ocean Sanctuary">Beachfront Luxury Villas</option>
+            <option value="Eco Safari Glamping">Eco-Safari Glamping Lodges</option>
+            <option value="Beachfront Ocean Sanctuary">Beachfront Private Villas</option>
             <option value="Custom Mixed Selection">Custom Combination (Handpicked by Specialist)</option>
           </select>
         </div>

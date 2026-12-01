@@ -38,7 +38,7 @@ export const EXPERIENCES: TravelExperience[] = [
     slug: "weddings-in-the-sun",
     title: "Weddings in the Sun",
     tagline: "Exotic Celebrations, Colonial Fortresses & Golden Shore Vows",
-    shortDesc: "As far as exotic wedding destinations go, Sri Lanka trumps all other. You can get married on its golden beaches, jungle settings, colonial fortresses, or misty tea plantations with traditional Kandyan drummers and romantic island luxury.",
+    shortDesc: "As far as exotic wedding destinations go, Sri Lanka trumps all other. You can get married on its golden beaches, jungle settings, colonial fortresses, or misty tea plantations with traditional Kandyan drummers and romantic island hospitality.",
     fullDesc: "As far as exotic wedding destinations go, Sri Lanka trumps all other. You can get married on its golden beaches, jungle settings, colonial ramparts, or amidst rolling emerald tea hills. Complete with rhythmic Kandyan drummers, traditional oil lamp ceremonies (Polkatu Pahana), elephant blessings, and Michelin-standard beachfront banquets.",
     image: "/images/experiences/Wedding.jpg",
     iconName: "Heart",

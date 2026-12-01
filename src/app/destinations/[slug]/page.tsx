@@ -35,15 +35,27 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: DestinationDetailPageProps): Promise<Metadata> {
   const dest = DESTINATIONS.find((d) => d.slug === params.slug);
-  if (!dest) return { title: "Destination Not Found | 3C Ceylon Tours" };
+  if (!dest) return { title: "Destination Not Found" };
+
+  const description = `${dest.description.slice(0, 155)}...`;
 
   return {
-    title: `${dest.name} Travel Guide | 3C Ceylon Tours`,
-    description: `${dest.description.slice(0, 160)}...`,
+    title: `${dest.name} Travel Guide`,
+    description,
+    alternates: {
+      canonical: `https://3cceylontours.com/destinations/${dest.slug}`,
+    },
     openGraph: {
-      title: `${dest.name} Luxury Travel Guide | 3C Ceylon Tours`,
+      title: `${dest.name} Travel Guide | 3C Ceylon Tours`,
       description: dest.tagline,
+      url: `https://3cceylontours.com/destinations/${dest.slug}`,
       images: [{ url: dest.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${dest.name} Travel Guide | 3C Ceylon Tours`,
+      description: dest.tagline,
+      images: [dest.image],
     },
   };
 }
@@ -67,7 +79,7 @@ export default function DestinationDetailPage({ params }: DestinationDetailPageP
     "name": dest.name,
     "description": dest.description,
     "image": dest.image,
-    "touristType": ["Cultural tourism", "Nature tourism", "Luxury tourism", "Wildlife safari"],
+    "touristType": ["Cultural tourism", "Nature tourism", "Private guided tours", "Wildlife safari"],
     "containedInPlace": {
       "@type": "Country",
       "name": "Sri Lanka"
@@ -108,7 +120,7 @@ export default function DestinationDetailPage({ params }: DestinationDetailPageP
         <div className="relative h-[480px] sm:h-[580px] md:h-[650px] rounded-3xl overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.25)] border border-gray-200/60 bg-neutral-950 group">
           <Image
             src={dest.image}
-            alt={`${dest.name} Sri Lanka Luxury Destination`}
+            alt={`${dest.name} Sri Lanka Destination`}
             fill
             priority
             quality={90}
@@ -272,7 +284,7 @@ export default function DestinationDetailPage({ params }: DestinationDetailPageP
               {/* Direct WhatsApp Callout */}
               <div className="pt-2">
                 <a
-                  href={getWhatsAppLink(`Hello 3C Ceylon Tours, I'd like to plan a private tour to ${dest.name}. Can you recommend the best itinerary and luxury hotels?`)}
+                  href={getWhatsAppLink(`Hello 3C Ceylon Tours, I'd like to plan a private tour to ${dest.name}. Can you recommend the best itinerary and boutique hotels?`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-4 rounded-full bg-[#329B38] hover:bg-[#3CA647] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center space-x-2 transition-all shadow-md hover:shadow-lg cursor-pointer"

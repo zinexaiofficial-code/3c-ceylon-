@@ -142,7 +142,7 @@ export const ExperienceBestSection: React.FC = () => {
             </h3>
 
             <p className="text-xs sm:text-sm text-[#526173] leading-relaxed font-normal">
-              We uphold world-class service standards with licensed chauffeur-guides, modern luxury transport fleet, and a responsible tourism ethos, ensuring every guest is treated with exceptional care.
+              We uphold world-class service standards with licensed chauffeur-guides, a modern comfortable transport fleet, and a responsible tourism ethos, ensuring every guest is treated with exceptional care.
             </p>
           </div>
 

@@ -38,12 +38,22 @@ export async function generateMetadata({ params }: PackageDetailPageProps): Prom
   if (!pkg) return { title: "Tour Package Not Found" };
 
   return {
-    title: `${pkg.title} | 3C Ceylon Tours`,
-    description: pkg.subtitle,
+    title: pkg.title,
+    description: `${pkg.subtitle}. ${pkg.tagline}`,
+    alternates: {
+      canonical: `https://3cceylontours.com/packages/${pkg.slug}`,
+    },
     openGraph: {
       title: `${pkg.title} | 3C Ceylon Tours`,
-      description: pkg.subtitle,
+      description: `${pkg.subtitle}. ${pkg.tagline}`,
+      url: `https://3cceylontours.com/packages/${pkg.slug}`,
       images: [{ url: pkg.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${pkg.title} | 3C Ceylon Tours`,
+      description: `${pkg.subtitle}. ${pkg.tagline}`,
+      images: [pkg.image],
     },
   };
 }

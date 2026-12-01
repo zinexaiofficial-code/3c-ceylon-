@@ -63,7 +63,7 @@ export const TripPlannerBar: React.FC = () => {
               className="w-full bg-transparent text-xs md:text-sm font-semibold text-[#172334] focus:outline-none cursor-pointer appearance-none"
             >
               <option value="" className="bg-white text-[#172334]">All Travel Styles</option>
-              <option value="Luxury" className="bg-white text-[#172334]">Ultra-Luxury & VIP</option>
+              <option value="Luxury" className="bg-white text-[#172334]">Private &amp; Tailor-Made</option>
               <option value="Wildlife" className="bg-white text-[#172334]">Wildlife & Safaris</option>
               <option value="Honeymoon" className="bg-white text-[#172334]">Honeymoon & Romance</option>
               <option value="Family" className="bg-white text-[#172334]">Family Adventure</option>

@@ -84,7 +84,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs sm:text-[13px] text-gray-300/80 leading-relaxed font-normal max-w-sm">
-              Tailor-made Sri Lanka luxury itineraries. Ancient cities, mist-veiled tea country, wild safari realms, and golden coastlines, planned by travel specialists who drive these roads themselves.
+              Tailor-made Sri Lanka travel itineraries. Ancient cities, mist-veiled tea country, wild safari realms, and golden coastlines, planned by travel specialists who drive these roads themselves.
             </p>
 
             {/* Social Media Row */}

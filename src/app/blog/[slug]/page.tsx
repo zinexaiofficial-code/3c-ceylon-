@@ -33,17 +33,27 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   if (!post) return { title: "Article Not Found" };
 
   return {
-    title: `${post.title} | 3C Ceylon Tours`,
+    title: post.title,
     description: post.metaDescription,
     keywords: post.keywords,
+    alternates: {
+      canonical: `https://3cceylontours.com/blog/${post.slug}`,
+    },
     openGraph: {
       title: `${post.title} | 3C Ceylon Tours`,
       description: post.metaDescription,
+      url: `https://3cceylontours.com/blog/${post.slug}`,
       type: "article",
       publishedTime: post.publishedDate,
       modifiedTime: post.updatedDate,
       authors: [post.author.name],
       images: [{ url: post.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${post.title} | 3C Ceylon Tours`,
+      description: post.metaDescription,
+      images: [post.image],
     },
   };
 }

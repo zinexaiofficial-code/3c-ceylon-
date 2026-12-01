@@ -10,7 +10,7 @@ export interface BlogPost {
   title: string;
   excerpt: string;
   readTime: string;
-  category: "Destinations" | "Travel Advice" | "Itineraries" | "Wildlife" | "Honeymoon & Luxury";
+  category: "Destinations" | "Travel Advice" | "Itineraries" | "Wildlife" | "Honeymoon & Romance";
   image: string;
   author: {
     name: string;
@@ -157,7 +157,7 @@ export const BLOG_POSTS: BlogPost[] = [
     sections: [
       {
         heading: "Itinerary Overview & Route Map",
-        content: "With seven days, the secret to an effortless vacation is avoiding zigzag drives. By employing a dedicated private chauffeur-guide with a luxury vehicle, you eliminate stressful train delays, luggage juggling, and confusing public connections. This classic loop journeys from Colombo northeast into the ancient Cultural Triangle, climbs into the central highlands, and returns via the golden south coast expressway."
+        content: "With seven days, the secret to an effortless vacation is avoiding zigzag drives. By employing a dedicated private chauffeur-guide with a comfortable air-conditioned vehicle, you eliminate stressful train delays, luggage juggling, and confusing public connections. This classic loop journeys from Colombo northeast into the ancient Cultural Triangle, climbs into the central highlands, and returns via the golden south coast expressway."
       },
       {
         heading: "Day 1 to Day 3: Ancient Wonders",
@@ -180,7 +180,7 @@ export const BLOG_POSTS: BlogPost[] = [
     image: "/images/tea-plantations.jpg",
     author: {
       name: "3C Ceylon Tours Editorial Team",
-      role: "Luxury Travel Curators",
+      role: "Tailor-Made Travel Curators",
       avatar: "/images/logo.png"
     },
     publishedDate: "2026-02-05",
@@ -208,7 +208,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         heading: "Days 6 to 10: Ella Rails to Leopard Lands & Ocean",
-        content: "Ride the iconic mountain train to Ella, walk the Demodara Nine Arches Bridge, and hike Little Adam's Peak. Descend into the coastal savannah of Yala for double game drives tracking leopards and sloth bears. Conclude with two nights in Galle Fort or a luxury beach resort in Weligama before an effortless expressway drive to the airport."
+        content: "Ride the iconic mountain train to Ella, walk the Demodara Nine Arches Bridge, and hike Little Adam's Peak. Descend into the coastal savannah of Yala for double game drives tracking leopards and sloth bears. Conclude with two nights in Galle Fort or a boutique beach resort in Weligama before an effortless expressway drive to the airport."
       }
     ],
     relatedSlugs: ["7-day-sri-lanka-itinerary", "best-wildlife-safaris-in-sri-lanka", "things-to-do-in-ella"]
@@ -304,7 +304,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Sri Lanka Honeymoon Guide: The Most Romantic Resorts & Secret Escapes",
     excerpt: "Dreamy colonial bungalows with private butlers, cliffside pool villas, starlit beach dinners, and couples Ayurvedic wellness sanctuaries.",
     readTime: "7 min read",
-    category: "Honeymoon & Luxury",
+    category: "Honeymoon & Romance",
     image: "/images/honeymoon-luxury.jpg",
     author: {
       name: "3C Ceylon Tours Editorial Team",
@@ -313,8 +313,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     publishedDate: "2026-02-22",
     updatedDate: "2026-03-09",
-    metaDescription: "Plan an unforgettable Sri Lanka honeymoon. Curated luxury resorts, romantic private villas, high tea in tea country, and candlelit seafood dinners.",
-    keywords: ["sri lanka honeymoon guide", "romantic resorts sri lanka", "sri lanka honeymoon itinerary", "luxury honeymoon sri lanka"],
+    metaDescription: "Plan an unforgettable Sri Lanka honeymoon. Curated romantic resorts, private villas, high tea in tea country, and candlelit seafood dinners.",
+    keywords: ["sri lanka honeymoon guide", "romantic resorts sri lanka", "sri lanka honeymoon itinerary", "honeymoon travel sri lanka"],
     tableOfContents: [
       "Why Sri Lanka is the Ideal Honeymoon Destination",
       "Top Romantic Sanctuaries: Tea Trails, Amangalla & Cape Weligama",
@@ -372,7 +372,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         heading: "4. The Game-Changer: Dedicated Private Chauffeur-Guide",
-        content: "Renting a car without a local driver is strongly discouraged due to erratic traffic, unfamiliar road markings, and mountain topography. A licensed private tourist chauffeur-guide from 3C Ceylon Tours transforms your journey: providing safe driving in luxury air-conditioned vehicles, seamless checkpoint handling, insider access to local eateries, and deep cultural insight."
+        content: "Renting a car without a local driver is strongly discouraged due to erratic traffic, unfamiliar road markings, and mountain topography. A licensed private tourist chauffeur-guide from 3C Ceylon Tours transforms your journey: providing safe driving in comfortable air-conditioned vehicles, seamless checkpoint handling, insider access to local eateries, and deep cultural insight."
       }
     ],
     relatedSlugs: ["best-time-to-visit-sri-lanka", "7-day-sri-lanka-itinerary", "best-places-to-visit-in-sri-lanka"]

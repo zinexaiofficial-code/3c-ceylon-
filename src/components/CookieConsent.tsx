@@ -143,7 +143,7 @@ export const CookieConsent: React.FC = () => {
             {/* Content */}
             <div className="space-y-3.5 text-xs sm:text-[13px] text-gray-300 leading-relaxed">
               <p>
-                At <strong className="text-white">3C Ceylon Tours (Pvt) Ltd</strong>, we prioritize your privacy and transparency. We operate a streamlined, privacy-respecting website designed for discerning luxury travelers.
+                At <strong className="text-white">3C Ceylon Tours (Pvt) Ltd</strong>, we prioritize your privacy and transparency. We operate a streamlined, privacy-respecting website designed for discerning travelers.
               </p>
 
               <div className="bg-white/5 rounded-2xl p-3.5 border border-white/10 space-y-2">

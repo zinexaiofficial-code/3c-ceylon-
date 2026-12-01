@@ -18,7 +18,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Marta & Mark",
     country: "Spain",
     flag: "🇪🇸",
-    tourTaken: "Honeymoon & Luxury Cultural Escape",
+    tourTaken: "Honeymoon & Cultural Escape",
     date: "March 2026",
     rating: 5,
     avatarText: "MM",
@@ -31,7 +31,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Arthur & Eleanor Vance",
     country: "United Kingdom",
     flag: "🇬🇧",
-    tourTaken: "14-Day Grand Ceylon Luxury Tour",
+    tourTaken: "14-Day Grand Ceylon Tour",
     date: "February 2026",
     rating: 5,
     avatarText: "AV",
@@ -49,7 +49,7 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     avatarText: "HF",
     quote: "The kids had the adventure of a lifetime, and parents got to truly relax!",
-    review: "Traveling with three kids can be stressful, but our chauffeur-guide Shantha was a godsend. He was patient, funny, and incredibly knowledgeable. The private van was spotless and comfortable throughout our entire tour. The turtle hatchery in Kosgoda, the scenic train ride, and the elephant safaris kept the children completely captivated while the luxury villas gave us total peace of mind.",
+    review: "Traveling with three kids can be stressful, but our chauffeur-guide Shantha was a godsend. He was patient, funny, and incredibly knowledgeable. The private van was spotless and comfortable throughout our entire tour. The turtle hatchery in Kosgoda, the scenic train ride, and the elephant safaris kept the children completely captivated while the serene villas gave us total peace of mind.",
     image: "/images/testimonials/family-red-car.png"
   },
   {
@@ -62,7 +62,7 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     avatarText: "JM",
     quote: "Pure enchantment. The most romantic journey of our lives.",
-    review: "3C Ceylon Tours organized our dream honeymoon in Sri Lanka. The attention to intimate details—from candlelit beach dinners under tropical stars to private observation train tickets in the tea country—was magical. We felt treated like royalty from start to finish. We cannot recommend them highly enough to anyone seeking a luxury holiday in Ceylon.",
+    review: "3C Ceylon Tours organized our dream honeymoon in Sri Lanka. The attention to intimate details—from candlelit beach dinners under tropical stars to private observation train tickets in the tea country—was magical. We felt treated like royalty from start to finish. We cannot recommend them highly enough to anyone seeking a tailor-made holiday in Ceylon.",
     image: "/images/testimonials/couple-temple.png"
   },
   {

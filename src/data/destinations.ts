@@ -228,7 +228,7 @@ export const DESTINATIONS: Destination[] = [
     name: "Galle Fort",
     province: "Southern Province",
     tagline: "UNESCO 17th-Century Living Dutch Colonial Citadel",
-    description: "Built first by the Portuguese in 1588 and extensively fortified by the Dutch in the 17th century, Galle Fort is Asia's best-preserved European sea fortress. Within its massive coral-and-granite ramparts lies a living, vibrant colonial town where historic villas are transformed into luxury boutique hotels, jewel boutiques, chic cafes, and art galleries. Sunset strolls along the lighthouse ramparts over the Indian Ocean are unforgettable.",
+    description: "Built first by the Portuguese in 1588 and extensively fortified by the Dutch in the 17th century, Galle Fort is Asia's best-preserved European sea fortress. Within its massive coral-and-granite ramparts lies a living, vibrant colonial town where historic villas are transformed into handpicked boutique hotels, jewel boutiques, chic cafes, and art galleries. Sunset strolls along the lighthouse ramparts over the Indian Ocean are unforgettable.",
     image: "/images/destinations/main/galle.jpg",
     gallery: [
       "/images/places/galle/IMG_3596.JPG",
@@ -313,7 +313,7 @@ export const DESTINATIONS: Destination[] = [
     ],
     insiderTips: [
       "Book an early morning 05:45 AM safari; leopards are most active during the first two hours of daylight.",
-      "Choose a private luxury open-top jeep with cushioned seats and 360-degree camera rails rather than shared jeeps.",
+      "Choose a private open-top safari jeep with cushioned seats and 360-degree camera rails rather than shared jeeps.",
       "Block 1 closes annually for conservation from September to mid-October — explore adjacent Lunugamvehera instead."
     ],
     relatedPackageSlugs: [
@@ -576,7 +576,7 @@ export const DESTINATIONS: Destination[] = [
     name: "Heritance Kandalama",
     province: "Central Province / Dambulla",
     tagline: "Geoffrey Bawa's Architectural Masterpiece in the Jungle",
-    description: "Designed by Sri Lanka's legendary master architect Geoffrey Bawa, Heritance Kandalama is celebrated worldwide as a tour de force of sustainable luxury. Stretching 1 kilometer along a dramatic granite cliff face, the building is wrapped in creeping vines, wild fig trees, and timber pavilions that blur the boundary between human design and nature. Overlooking the serene Kandalama reservoir, wild monkeys and exotic birds roam the open-air corridors.",
+    description: "Designed by Sri Lanka's legendary master architect Geoffrey Bawa, Heritance Kandalama is celebrated worldwide as a tour de force of sustainable hospitality and architecture. Stretching 1 kilometer along a dramatic granite cliff face, the building is wrapped in creeping vines, wild fig trees, and timber pavilions that blur the boundary between human design and nature. Overlooking the serene Kandalama reservoir, wild monkeys and exotic birds roam the open-air corridors.",
     image: "/images/destinations/main/heritance-kandalama.jpg",
     gallery: [
       "/images/places/heritance-kandalama/IMG_3540.JPG",
@@ -621,8 +621,8 @@ export const DESTINATIONS: Destination[] = [
     slug: "vil-uyana",
     name: "Vil Uyana (Sigiriya)",
     province: "Central Province / Sigiriya",
-    tagline: "Overwater Chalets & Reclaimed Wetland Luxury Sanctuary",
-    description: "Jetwing Vil Uyana represents the pinnacle of eco-luxury hospitality in Sri Lanka. Inspired by the ancient royal water gardens of Sigiriya, the retreat was created by re-flooding agricultural lands to create an expansive, thriving wetland reserve. Guests reside in thatched luxury chalets set on stilts over water, within paddy fields, or inside forest groves, where wild otters, peacocks, and nocturnal slender lorises thrive.",
+    tagline: "Overwater Chalets & Reclaimed Wetland Eco-Sanctuary",
+    description: "Jetwing Vil Uyana represents the pinnacle of eco-conscious hospitality in Sri Lanka. Inspired by the ancient royal water gardens of Sigiriya, the retreat was created by re-flooding agricultural lands to create an expansive, thriving wetland reserve. Guests reside in thatched private chalets set on stilts over water, within paddy fields, or inside forest groves, where wild otters, peacocks, and nocturnal slender lorises thrive.",
     image: "/images/destinations/main/vil-uyana.jpg",
     gallery: [
       "/images/places/vil-uyana/IMG_3527.JPG",
@@ -667,7 +667,7 @@ export const DESTINATIONS: Destination[] = [
     name: "Hikkaduwa & Hikka Tranz",
     province: "Southern Province",
     tagline: "Coral Sanctuaries, Giant Wild Sea Turtles & Coastal Vibe",
-    description: "Hikkaduwa is the legendary birthplace of Sri Lanka's coastal surf and beach culture. Famous for its National Coral Reef Marine Park, gentle green sea turtles that swim right up to the shoreline to be fed seaweed, and vibrant coastal dining, Hikkaduwa combines beachfront luxury at resorts like Hikka Tranz with laid-back beach cafes, live acoustic music, and world-class scuba diving over historic shipwrecks.",
+    description: "Hikkaduwa is the legendary birthplace of Sri Lanka's coastal surf and beach culture. Famous for its National Coral Reef Marine Park, gentle green sea turtles that swim right up to the shoreline to be fed seaweed, and vibrant coastal dining, Hikkaduwa combines beachfront hospitality at resorts like Hikka Tranz with laid-back beach cafes, live acoustic music, and world-class scuba diving over historic shipwrecks.",
     image: "/images/destinations/main/hikkaduwa.jpg",
     gallery: [
       "/images/places/hikka-tranz/IMG_3547.JPG",
@@ -745,7 +745,7 @@ export const DESTINATIONS: Destination[] = [
     insiderTips: [
       "Flash photography and white torches are strictly prohibited on the nesting beach to avoid disorienting mother turtles.",
       "Wear dark clothing and comfortable walking sandals for navigating sandy dunes under moonlight.",
-      "Nesting happens between 20:30 and midnight — combine with a tranquil luxury boutique stay in nearby Tangalle."
+      "Nesting happens between 20:30 and midnight — combine with a tranquil boutique stay in nearby Tangalle."
     ],
     relatedPackageSlugs: [
       "wild-sri-lanka-safari-big-four-expedition"

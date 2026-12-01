@@ -115,9 +115,9 @@ export const SRI_LANKA_EXPERIENCE_CATEGORIES: ExperienceCategory[] = [
         left: 26.5,
         labelPosition: "left",
         labelSide: "left",
-        description: "The gold standard of luxury beach resorts, river boat safaris, and adrenaline water sports.",
+        description: "The gold standard of beachfront resorts, river boat safaris, and adrenaline water sports.",
         link: "/destinations/bentota",
-        highlightText: "Luxury Watersports Haven"
+        highlightText: "Premier Watersports Haven"
       },
       {
         id: "unawatuna",
