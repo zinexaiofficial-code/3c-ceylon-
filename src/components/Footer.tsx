@@ -194,9 +194,9 @@ export const Footer: React.FC = () => {
               OFFICES
             </h3>
             <p className="text-xs sm:text-[13px] text-gray-300/80 leading-relaxed font-normal">
-              Level 12, West Tower,<br />
-              World Trade Center,<br />
-              Colombo 01,<br />
+              Sri Sumangala Road,<br />
+              Anangoda,<br />
+              Galle,<br />
               Sri Lanka
             </p>
           </div>
@@ -246,7 +246,7 @@ export const Footer: React.FC = () => {
               {COMPANY_INFO.phoneSecondary}
             </a>
             <span className="hidden sm:inline text-gray-600">•</span>
-            <span>Colombo, Sri Lanka</span>
+            <span>Anangoda, Galle, Sri Lanka</span>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-gray-400">

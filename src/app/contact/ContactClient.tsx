@@ -502,11 +502,11 @@ export function ContactClient() {
               </div>
             </div>
 
-            {/* Interactive Colombo Location Map */}
+            {/* Interactive Galle Location Map */}
             <div className="bg-white rounded-3xl p-5 shadow-[0_12px_40px_rgba(0,0,0,0.06)] border border-gray-200/90 space-y-3">
               <span className="text-xs font-bold uppercase tracking-wider text-[#0E6838] flex items-center space-x-1.5">
                 <MapPin className="w-4 h-4 text-[#0E6838]" />
-                <span>Our Location: Colombo World Trade Center</span>
+                <span>Our Location: Sri Sumangala Road, Anangoda, Galle</span>
               </span>
               <div ref={mapContainerRef} className="w-full h-56 rounded-2xl overflow-hidden border border-gray-200 bg-gray-100 flex items-center justify-center">
                 {isMapInView ? (
@@ -527,7 +527,7 @@ export function ContactClient() {
                           Enable Map
                         </button>
                         <a
-                          href="https://maps.google.com/?q=6.9338,79.8433"
+                          href="https://maps.google.com/?q=Sri+Sumangala+Road,+Anangoda,+Galle,+Sri+Lanka"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="px-3 py-1.5 rounded-lg border border-gray-300 hover:bg-gray-100 text-gray-700 text-[11px] font-medium transition-colors"
@@ -538,8 +538,8 @@ export function ContactClient() {
                     </div>
                   ) : (
                     <iframe
-                      title="3C Ceylon Tours Colombo Head Office"
-                      src="https://maps.google.com/maps?q=6.9338,79.8433&z=15&output=embed"
+                      title="3C Ceylon Tours Galle Head Office"
+                      src="https://maps.google.com/maps?q=Sri+Sumangala+Road,+Anangoda,+Galle,+Sri+Lanka&z=15&output=embed"
                       width="100%"
                       height="100%"
                       style={{ border: 0 }}

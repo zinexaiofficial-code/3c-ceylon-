@@ -74,14 +74,14 @@ export const COMPANY_INFO: CompanyInfo = {
   email: "info@3cceylon.com",
   inquiryEmail: "info@3cceylon.com",
   address: {
-    street: "Level 12, West Tower, World Trade Center",
-    city: "Colombo 01",
-    province: "Western Province",
+    street: "Sri Sumangala Road, Anangoda",
+    city: "Galle",
+    province: "Southern Province",
     country: "Sri Lanka",
-    postalCode: "00100",
+    postalCode: "80044",
     coordinates: {
-      lat: 6.9338,
-      lng: 79.8433
+      lat: 6.0663,
+      lng: 80.2468
     }
   },
   officeHours: "24/7 Dedicated Traveler Concierge (Colombo Standard Time GMT+5:30)",
